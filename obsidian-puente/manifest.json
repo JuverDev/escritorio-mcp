@@ -1,0 +1,9 @@
+{
+  "id": "jacinto-puente",
+  "name": "Jacinto · puente",
+  "version": "1.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Deja que Jacinto (el asistente de voz) sepa qué notas están abiertas, las lleve a una línea, sepa dónde se ve cada línea en pantalla y haga cambios puntuales que se deshacen con Ctrl+Z.",
+  "author": "Juver",
+  "isDesktopOnly": true
+}
